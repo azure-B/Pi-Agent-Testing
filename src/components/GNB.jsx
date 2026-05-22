@@ -1,26 +1,41 @@
-import React from 'react';
-import logo from '../img/logo.jpg';
 
-const GNB = ({ onMenuItemClick }) => {
-  return (
-    <nav className="flex items-center justify-between px-8 py-4 bg-white border-b border-gray-200">
-      <div className="flex items-center">
-        <img src={logo} alt="백석대학교 로고" className="h-10 w-auto mr-4" />
-        <span className="text-xl font-normal text-gray-800 tracking-tight">백석대 학생 포털</span>
-      </div>
-      <div className="flex items-center space-x-6">
-        <ul className="flex space-x-6 text-base font-medium text-gray-600">
-          <li className="hover:text-blue-600 cursor-pointer transition-colors" onClick={() => onMenuItemClick('all')}>홈</li>
-          <li className="hover:text-blue-600 cursor-pointer transition-colors" onClick={() => onMenuItemClick('academic_admin')}>학사행정</li>
-          <li className="hover:text-blue-600 cursor-pointer transition-colors" onClick={() => onMenuItemClick('course_registration')}>수강신청</li>
-          <li className="hover:text-blue-600 cursor-pointer transition-colors" onClick={() => onMenuItemClick('community')}>커뮤니티</li>
-        </ul>
-        <button className="px-5 py-2 text-sm font-semibold text-white bg-blue-700 rounded-lg hover:bg-blue-800 transition-colors">
-          로그인
-        </button>
-      </div>
-    </nav>
-  );
+import React from 'react';
+
+const GNB = ({ currentPage, onNavClick }) => {
+    // Define navigation items based on plan.md and previous Header
+    const navItems = [
+        { id: 'dashboard', label: 'DASHBOARD', href: '#dashboard' },
+        { id: 'community', label: 'COMMUNITY', href: '#community' },
+        { id: 'departments', label: 'DEPARTMENTS', href: '#departments' },
+        { id: 'reservations', label: 'RESERVATIONS', href: '#reservations' },
+    ];
+
+    return (
+        <header className="bg-surface-white border-b border-[#0D337F]/10 h-[80px] sticky top-0 z-50 flex justify-between items-center px-8 w-full">
+            <div className="flex items-center gap-4">
+                <img alt="Baekseok University Logo" className="h-10 w-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIBk-lMVMxZQaKZhIR5QJvx2LN1LwxRcwW8aebQTN5SRvq5bV-Aw4mdPIckPKtwIGQeCDIMIp9WtPoLEh1xfy9i8RTHgtUuMIfPQ1NASTR-sRPjnu3qAqnNQS623ByqMDGlI3WJtMkz0haS9xCdff3P4rvG7B8ScEiw4nHXSWEy1OmOBxbBjMMhnDWpZaO_SvC77h-DmUAD8fS_nJEqVoyTqt-6BevLE8PK6MiiSeOcJB3e-9pEXkUpqPxC4ecsX71OUP8xcR7jw" />
+                <div className="font-serif text-2xl text-bu-cobalt">Baekseok Student Hub</div>
+            </div>
+            <nav className="hidden md:flex gap-8 font-sans text-sm tracking-widest uppercase font-semibold text-text-muted">
+                {navItems.map(item => (
+                    <a
+                        key={item.id}
+                        className={`hover:text-bu-cobalt transition-colors ${currentPage === item.id ? 'border-b-2 border-bu-gold pb-1 text-bu-cobalt' : ''}`}
+                        href={item.href}
+                        onClick={(e) => {
+                            e.preventDefault(); // Prevent default anchor behavior
+                            onNavClick(item.id); // Call the handler from App.jsx
+                        }}
+                    >
+                        {item.label}
+                    </a>
+                ))}
+            </nav>
+            <div className="flex items-center gap-4 text-bu-cobalt">
+                <span className="material-symbols-outlined cursor-pointer text-2xl">account_circle</span>
+            </div>
+        </header>
+    );
 };
 
 export default GNB;

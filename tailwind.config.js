@@ -6,27 +6,87 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        bu: {
-          deep: '#0D337F',      // 백석 시그니처 딥 네이비 (메인)
-          cobalt: '#1455B7',    // 백석 에너제틱 코발트 블루 (포인트/액티브)
-          sky: '#348FE2',       // 백석 하이라이트 스카이 블루 (강조/뱃지)
-          light: '#F0F4FA',     // 아카데믹 백그라운드 (연한 블루그레이)
-          card: '#FFFFFF',      // 카드 영역용 백색
-          textDark: '#1A2332',  // 텍스트 검은색
-          textMuted: '#5C6B82', // 텍스트 회색
-        }
-      },
-      backgroundImage: {
-        // 백석대학교 심볼 마크에서 차용해온 시그니처 블루 삼색 그라데이션
-        'bu-gradient': 'linear-gradient(135deg, #0D337F 0%, #1455B7 50%, #348FE2 100%)',
-        'bu-sky-gradient': 'linear-gradient(135deg, #1455B7 0%, #348FE2 100%)',
+        primary: "#0d337f",
+        gold: "#C5A880",
+        surface: "#F1F4F6",
+        "surface-white": "#ffffff",
+        "text-main": "#181c1e",
+        "text-muted": "#444651",
+        "surface-container": "#ebeef0",
+        "on-background": "#181c1e",
+        "surface-variant": "#e0e3e5",
+        "outline-variant": "#c4c6d3",
+        "on-secondary-fixed": "#001943",
+        "error-container": "#ffdad6",
+        "tertiary-fixed-dim": "#e0c298",
+        "surface-container-high": "#e5e9eb",
+        "on-error-container": "#93000a",
+        "background": "#f7fafc",
+        "primary-container": "#0d337f",
+        "tertiary-fixed": "#fedeb2",
+        "secondary-container": "#6899fe",
+        "on-primary": "#ffffff",
+        "error": "#ba1a1a",
+        "surface-dim": "#d7dadc",
+        "on-tertiary-fixed": "#281800",
+        "inverse-on-surface": "#eef1f3",
+        "surface-container-highest": "#e0e3e5",
+        "inverse-primary": "#b3c5ff",
+        "primary-fixed": "#dbe1ff",
+        "on-primary-container": "#839ff1",
+        "surface-container-lowest": "#ffffff",
+        "tertiary-container": "#483516",
+        "secondary": "#1d5abc",
+        "inverse-surface": "#2d3133",
+        "outline": "#747682",
+        "surface-tint": "#3d5ba8",
+        "surface-container-low": "#f1f4f6",
+        "primary-fixed-dim": "#b3c5ff",
+        "on-secondary-container": "#003072",
+        "on-error": "#ffffff",
+        "secondary-fixed": "#d9e2ff",
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "on-surface-variant": "#444651",
+        "surface": "#f7fafc",
+        "surface-bright": "#f7fafc",
+        "on-tertiary-container": "#ba9d76",
+        "on-primary-fixed": "#001849",
+        "tertiary": "#312004",
+        "on-tertiary-fixed-variant": "#584323",
+        "secondary-fixed-dim": "#afc6ff",
+        "on-surface": "#181c1e",
+        "on-secondary-fixed-variant": "#004299",
+        "on-primary-fixed-variant": "#22428e"
       },
       fontFamily: {
-        serif: ['Georgia', 'Pretendard Serif', 'serif'], // 세련된 아카데믹 세리프 서체
-        sans: ['Pretendard', 'Inter', 'sans-serif'],     // 본문 고딕
+        serif: ['Libre Caslon Text', 'serif'],
+        sans: ['Inter', 'sans-serif'],
+        "headline-md": ["Libre Caslon Text"],
+        "headline-lg-mobile": ["Libre Caslon Text"],
+        "display-lg": ["Libre Caslon Text"],
+        "label-md": ["Hanken Grotesk"],
+        "body-md": ["Hanken Grotesk"],
+        "body-lg": ["Hanken Grotesk"],
+        "headline-lg": ["Libre Caslon Text"],
+        "display-lg-mobile": ["Libre Caslon Text"]
       },
-      boxShadow: {
-        'bu-shadow': '0 10px 30px -10px rgba(13, 51, 127, 0.12), 0 1px 3px rgba(0, 0, 0, 0.02)',
+      fontSize: {
+        "headline-md": ["24px", { lineHeight: "1.3", fontWeight: "400" }],
+        "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "400" }],
+        "display-lg": ["64px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "400" }],
+        "label-md": ["14px", { lineHeight: "1.0", letterSpacing: "0.05em", fontWeight: "600" }],
+        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+        "headline-lg": ["40px", { lineHeight: "1.2", fontWeight: "400" }],
+        "display-lg-mobile": ["40px", { lineHeight: "1.2", fontWeight: "400" }]
+      },
+      spacing: {
+        "unit": "4px",
+        "margin-mobile": "20px",
+        "gutter": "24px",
+        "column-gap": "32px",
+        "margin-desktop": "64px"
       }
     }
   },
