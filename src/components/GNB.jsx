@@ -32,7 +32,7 @@ const GNB = ({ currentPage, onNavClick }) => {
                 ))}
             </nav>
             <div className="flex items-center gap-4 text-bu-cobalt">
-                <span className="material-symbols-outlined cursor-pointer text-2xl">account_circle</span>
+                <span className="material-symbols-outlined cursor-pointer text-2xl" onClick={() => onNavClick('profile')}>account_circle</span>
             </div>
         </header>
     );

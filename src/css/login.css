@@ -1,0 +1,13 @@
+/* login.css */
+
+.login-card {
+    border: 1px solid #C5A880;
+    background: #ffffff;
+    perspective: 1000px; /* 3D 효과 향상 */
+    transform-style: preserve-3d;
+}
+
+input:focus {
+    outline: none;
+    border-bottom: 2px solid #1d5abc !important;
+}

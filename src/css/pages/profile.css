@@ -1,0 +1,82 @@
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+/* Base styles from profile.html */
+body {
+    background-color: #f7fafc; /* surface */
+    color: #181c1e; /* on-surface */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Material Symbols Outlined font */
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px; /* Default size, can be overridden by Tailwind */
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Additional custom styles can be added here if needed */
+/* For example, if specific element requires more than Tailwind can provide */
+
+/* Styles for the table (if any specific overrides are needed) */
+.overflow-x-auto table thead tr {
+    background-color: #0d337f; /* primary-container */
+    color: #ffffff; /* on-primary */
+}
+
+.overflow-x-auto table tbody tr {
+    border-bottom: 1px solid rgba(196, 198, 211, 0.3); /* outline-variant/30 */
+}
+
+.overflow-x-auto table tbody tr:hover {
+    background-color: rgba(224, 227, 229, 0.5); /* surface-variant/50 */
+}
+
+.overflow-x-auto th,
+.overflow-x-auto td {
+    padding: 12px;
+    border-color: #c4c6d3; /* outline-variant */
+}
+
+.overflow-x-auto th {
+    font-size: 0.8rem !important;
+    font-weight: 600; /* label-md */
+    letter-spacing: 0.05em; /* label-md */
+}
+
+.overflow-x-auto td {
+    font-size: 0.8rem !important;
+    font-weight: 400; /* body-md */
+}
+
+/* Specific border styles for table cells */
+.overflow-x-auto th.border-r,
+.overflow-x-auto td.border-r {
+    border-right-width: 1px;
+    border-right-style: solid;
+    border-right-color: rgba(255, 255, 255, 0.3); /* Example for primary-fixed-dim/30 or similar */
+}
+
+.overflow-x-auto td.text-error {
+    color: #ba1a1a; /* error */
+}
+
+/* Responsive adjustments if necessary */
+@media (max-width: 768px) {
+    .gap-column-gap {
+        gap: 24px; /* Default gap from tailwind.config.js */
+    }
+}
