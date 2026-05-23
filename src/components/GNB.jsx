@@ -6,8 +6,8 @@ const GNB = ({ currentPage, onNavClick }) => {
     const navItems = [
         { id: 'dashboard', label: 'DASHBOARD', href: '#dashboard' },
         { id: 'community', label: 'COMMUNITY', href: '#community' },
-        { id: 'departments', label: 'DEPARTMENTS', href: '#departments' },
         { id: 'reservations', label: 'RESERVATIONS', href: '#reservations' },
+        { id: 'campustour', label: 'campustour', href: '#campustour' },
     ];
 
     return (

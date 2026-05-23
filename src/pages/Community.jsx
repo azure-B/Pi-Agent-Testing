@@ -1,9 +1,9 @@
 import React from 'react';
-import '../css/community.css'; // CSS 파일 임포트
+import '../css/pages/community.css'; // CSS 파일 임포트
 
 const Community = () => {
     return (
-        <div className="flex flex-1 max-w-screen-2xl mx-auto w-full relative z-10">
+        <div className="flex flex-1 max-w-screen-2xl mx-auto w-full relative z-10 pt-20">
             {/* SideNavBar */}
             <aside className="hidden md:flex flex-col h-[calc(100vh-80px)] w-64 border-r border-outline-variant sticky top-20 pt-8 shrink-0 z-60">
                 <div className="px-6 mb-8">
