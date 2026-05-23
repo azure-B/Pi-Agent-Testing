@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
 import GNB from './components/GNB';
 import Community from './pages/Community';
+import Reservation from './pages/Reservation';
 
 const HeroSection = () => (
     <section className="mb-12">
@@ -219,7 +220,7 @@ const App = () => {
                 {currentPage === 'community' && <Community />}
                 {/* Add other pages here */}
                 {currentPage === 'departments' && <div>Departments Page Content</div>}
-                {currentPage === 'reservations' && <div>Reservations Page Content</div>}
+                {currentPage === 'reservations' && <Reservation />}
             </main>
             <Footer />
         </div>

@@ -11,7 +11,7 @@ const GNB = ({ currentPage, onNavClick }) => {
     ];
 
     return (
-        <header className="bg-surface-white border-b border-[#0D337F]/10 h-[80px] sticky top-0 z-50 flex justify-between items-center px-8 w-full">
+        <header className="bg-background border-b border-[#0D337F]/10 h-[80px] sticky top-0 z-50 flex justify-between items-center px-8 w-full z-50">
             <div className="flex items-center gap-4">
                 <img alt="Baekseok University Logo" className="h-10 w-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIBk-lMVMxZQaKZhIR5QJvx2LN1LwxRcwW8aebQTN5SRvq5bV-Aw4mdPIckPKtwIGQeCDIMIp9WtPoLEh1xfy9i8RTHgtUuMIfPQ1NASTR-sRPjnu3qAqnNQS623ByqMDGlI3WJtMkz0haS9xCdff3P4rvG7B8ScEiw4nHXSWEy1OmOBxbBjMMhnDWpZaO_SvC77h-DmUAD8fS_nJEqVoyTqt-6BevLE8PK6MiiSeOcJB3e-9pEXkUpqPxC4ecsX71OUP8xcR7jw" />
                 <div className="font-serif text-2xl text-bu-cobalt">Baekseok Student Hub</div>
